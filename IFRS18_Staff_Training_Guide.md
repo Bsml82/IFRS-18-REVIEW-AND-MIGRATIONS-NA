@@ -6,7 +6,7 @@
 
 ## 1. Introduction
 
-### 1.1 What is IFRS 18?
+### 1.1 What is IFRS 18? - Do You know it
 
 IFRS 18 *Presentation and Disclosure in Financial Statements* is a new standard issued by the International Accounting Standards Board (IASB) in April 2024. It replaces IAS 1 *Presentation of Financial Statements* and mainly changes the **income statement** (officially, the statement of profit or loss).
 
