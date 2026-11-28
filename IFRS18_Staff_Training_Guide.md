@@ -1,4 +1,4 @@
-# IFRS 18 Made Simple
+# IFRS 18 Made Simple by Nasir Abbas
 
 **A Beginner's Training Guide: Key Changes, Impact and Migration**
 
